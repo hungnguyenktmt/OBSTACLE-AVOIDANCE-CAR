@@ -2,7 +2,7 @@
 
 An Arduino Uno drives four wheels in two independent pairs. A servo rotates a single ultrasonic sensor to compare the paths on either side before the car turns.
 
-[Arduino sketch](firmware/Rover/Rover.ino) · [Electrical schematic (PDF)](schematic.pdf)
+[Arduino sketch](firmware/mainsrc.ino) · [Electrical schematic (PDF)](schematic.pdf)
 
 <p align="center">
   <img src="media/side-view.jpg" width="61%" alt="Side view of the assembled car with four TT motors">
